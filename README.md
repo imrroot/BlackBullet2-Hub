@@ -1,0 +1,133 @@
+> [!IMPORTANT]
+> **Want to publish your plugin, config, tool, or theme here for free?** Contact the Main Developer on Telegram: **[@MrRooot](https://t.me/MrRooot)** (`https://t.me/MrRooot`)
+
+<div align="center">
+
+<img src="assets/logo.png" width="112" height="112" alt="BlackBullet2 Hub Logo" />
+
+# BlackBullet2 Hub
+
+**Official public Marketplace catalog for Configs, Signed Plugins, External Tools & Themes in [BlackBullet2](https://github.com/imrroot/BlackBullet2/releases/latest)**
+
+[![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0ea5a4?style=for-the-badge)](https://github.com/imrroot/BlackBullet2-Hub/releases/tag/catalog)
+[![Submit](https://img.shields.io/badge/Submit%20Free-%40MrRooot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MrRooot)
+[![Plugins](https://img.shields.io/badge/Signed%20Plugins-1-22c55e?style=for-the-badge)](#plugins-catalog)
+[![Themes](https://img.shields.io/badge/Themes-6-8b5cf6?style=for-the-badge)](#themes-catalog)
+
+[![Channel](https://img.shields.io/badge/Telegram%20Channel-t.me%2FBlackBullet2-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/BlackBullet2)
+[![Group](https://img.shields.io/badge/Community%20Group-t.me%2Fblackbulletgroup-1D8BC8?style=flat-square&logo=telegram&logoColor=white)](https://t.me/blackbulletgroup)
+[![Releases](https://img.shields.io/badge/BlackBullet2-Latest%20Release-18181b?style=flat-square&logo=github)](https://github.com/imrroot/BlackBullet2/releases/latest)
+
+</div>
+
+---
+
+## Marketplace Feed URLs
+
+**BlackBullet2 Hub** automatically syncs all four official catalogs below (ETag-cached):
+
+| Marketplace | Feed URL |
+| :--- | :--- |
+| **Configs** | `https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/configs/configs.json` |
+| **Plugins (Signed)** | `https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/plugins/plugins.json` |
+| **External Tools** | `https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/tools/tools.json` |
+| **Themes** | `https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/themes/themes.json` |
+
+---
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="assets/hub-marketplace.png">
+        <img src="assets/hub-marketplace.png" alt="BlackBullet2 Hub Marketplace" />
+      </a>
+      <br /><sub><b>Marketplace</b> — browse configs, plugins, tools &amp; themes</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/hub-builder.png">
+        <img src="assets/hub-builder.png" alt="BlackBullet2 Hub Native C++ Plugin Builder" />
+      </a>
+      <br /><sub><b>Plugin Builder</b> — build native C++ ABI v1 plugins</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="assets/hub-about.png">
+        <img src="assets/hub-about.png" alt="BlackBullet2 Hub About and Support" />
+      </a>
+      <br /><sub><b>About &amp; Support</b> — official channels &amp; wallets</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Plugins Catalog
+
+| Plugin | Version | Category | Exported Blocks | Package Download | Size |
+| :--- | :---: | :---: | :--- | :--- | ---: |
+| **Rdp** | `1.0.0` | Network | `Rdp.Connect`, `Rdp.Inspect` | [Rdp-1.0.0-win64.zip](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/Rdp-1.0.0-win64.zip) | 3.01 MB |
+
+- **Rdp (`1.0.0`)** — Signed native C++ ABI v1 RDP connector & inspector with CredSSP/NLA v2–v6, NTLMv2 (MIC + channel binding), detailed `NTSTATUS`/`ERRINFO_*` classification, custom X.509 cert pinning/verification, and HTTP/SOCKS proxy support. Self-contained Windows x64 archive (SHA-256 `987dd1dda5509efcf8a64a76d7ee9232dfb04e7f50e1148bc9c3d9ddc51a1f0e`).
+
+---
+
+## Themes Catalog
+
+All themes are WCAG-contrast-checked, validated against the **BlackBullet2** View schema, and install directly into **Settings → View templates** (one click **Save** or **Apply** inside Hub).
+
+| Theme | Mode | Background | Surface | Accent | Summary |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Emerald Void** | `Dark` | `#090d0c` | `#131b19` | `#10b981` | Deep obsidian charcoal paired with luminous emerald accents and crisp high-contrast typography. |
+| **Crimson Carbon** | `Dark` | `#0c0c0e` | `#17171b` | `#fb7185` | Matte carbon-black workspace accented with sharp rose-crimson highlights and neutral steel borders. |
+| **Solar Ember** | `Dark` | `#110f0d` | `#1d1915` | `#f59e0b` | Warm espresso-slate dark palette with amber-gold highlights for comfortable late-night readability. |
+| **Arctic Slate** | `Dark` | `#0c1220` | `#151f33` | `#38bdf8` | Crisp Nordic blue-slate workspace with luminous sky-cyan accents and clean modern contrast. |
+| **Nordic Frost** | `Light` | `#eef3f8` | `#ffffff` | `#1d4ed8` | Airy cool-ice light theme with crisp navy typography and confident cobalt-blue accents. |
+| **Sakura Mist** | `Light` | `#faf4f6` | `#ffffff` | `#be185d` | Clean porcelain-blush light theme with deep plum-slate text and vibrant berry accents. |
+
+---
+
+## Configs & External Tools
+
+- **`configs/configs.json`** — Free community configs catalog (ready for submissions).
+- **`tools/tools.json`** — Standalone companion tools catalog (SHA-256 verified, extracted to `UserData/Tools`).
+
+---
+
+## Publishing Your Work
+
+Want to list your config, signed native C++ plugin, external tool, or custom theme here for free? Message the Main Developer on Telegram:
+
+- **Main Developer:** **[@MrRooot](https://t.me/MrRooot)** — https://t.me/MrRooot
+
+> **Privacy notice:** No BlackBullet2 source code is hosted in this repository. Only public catalog metadata, screenshots, themes, and compiled signed binary release assets are published.
+
+---
+
+## Official Channels & Links
+
+| Channel | Link |
+| :--- | :--- |
+| **Main Developer (Submissions)** | [@MrRooot](https://t.me/MrRooot) · `https://t.me/MrRooot` |
+| **Official Telegram Channel** | [t.me/BlackBullet2](https://t.me/BlackBullet2) · `https://t.me/BlackBullet2` |
+| **Community Group** | [t.me/blackbulletgroup](https://t.me/blackbulletgroup) · `https://t.me/blackbulletgroup` |
+| **BlackBullet2 Releases** | [github.com/imrroot/BlackBullet2](https://github.com/imrroot/BlackBullet2/releases/latest) |
+
+---
+
+## Support BlackBullet2
+
+| Asset | Network | Address |
+| :--- | :--- | :--- |
+| **ETH** | Ethereum | `0x405Ac3ECAbfF883c6e5e03913Eb48e5a72603452` |
+| **LTC** | Litecoin | `ltc1qhsa469ug6zqhx3xqgutjhpdrmlg28fn9dx858f` |
+| **TON** | Toncoin | `UQBV_3pzOGnpeVqAnNMgcAmmXFdrkNmlogsJ_1qnI_n7VeXy` |
+| **BNB** | BNB Chain | `bnb1l5xaekqs7g7txvwt57grhpeaq9qewv0pvfesek` |
+| **USDT (ETH)** | ERC-20 | `0x405Ac3ECAbfF883c6e5e03913Eb48e5a72603452` |
+| **USDT (TRON)** | TRC-20 | `TENHrpXoe6w1u5V56stvaU9kiTUkTWBYD2` |
+
+---
+
+<div align="center">
+  <sub>All respect to <b>Ruri</b> (developer of OpenBullet 2), whose pioneering work inspired BlackBullet2.</sub>
+</div>
