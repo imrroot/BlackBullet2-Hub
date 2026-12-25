@@ -1,44 +1,46 @@
 {
   "schema_version": 1,
   "repository": "imrroot/BlackBullet2-Hub",
-  "updated_utc": "2026-12-25T10:58:06Z",
+  "updated_utc": "2026-12-25T11:35:40Z",
   "configs": [
     {
-      "id": "rdp-checker-sample",
-      "name": "RDP Checker (Sample)",
+      "id": "rdp-tls-nla-inspector",
+      "name": "RDP TLS & NLA Inspector",
       "version": "1.0.0",
       "author": "Main Developer MrRoot",
       "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/logo.png",
-      "summary": "Sample config demonstrating required Rdp plugin, custom RdpHostUserPass (host:user:pass) wordlist type, and RDP_LOCKED custom status auto-merge.",
-      "description_markdown": "Official **sample config** showing how **BlackBullet2 Hub** resolves config dependencies automatically.\n\n- **Required Plugin:** `Rdp` (`Rdp.Connect`)\n- **Required Wordlist Type:** `RdpHostUserPass` \u2014 format `HOST:USER:PASS` (separator `:`, aliases `IP,USERNAME,PASSWORD`)\n- **Required Custom Status:** `RDP_LOCKED` (`#F59E0B`) for locked, disabled, or expired accounts\n- **Captures:** `rdpStatus`, `rdpCategory`, `rdpAuthenticated`, `rdpServerOs`, `rdpProtocol`\n\n### Keycheck Mapping\n- **SUCCESS** \u2014 `rdpStatus == SUCCESS`\n- **RDP_LOCKED** \u2014 `ACCOUNT_LOCKED`, `ACCOUNT_DISABLED`, `PASSWORD_EXPIRED`, `PASSWORD_MUST_CHANGE`, `ACCOUNT_EXPIRED`, `ACCOUNT_RESTRICTION`, `LOGON_HOURS`, `INVALID_WORKSTATION`, `RDP_NOT_ALLOWED`, `SMARTCARD_REQUIRED`\n- **RETRY** \u2014 `NETWORK_ERROR`, `TIMEOUT`, `NO_LOGON_SERVERS`\n- **FAIL** \u2014 `BAD_PASSWORD`, `USER_NOT_FOUND`, `LOGON_FAILURE`, `ACCESS_DENIED`, `DOMAIN_NOT_FOUND`\n\n> Only for authorized testing against servers you own or have permission to check.",
+      "summary": "Defensive RDP posture audit using Rdp.Inspect to verify NLA enforcement, TLS 1.2+ negotiation, and X.509 certificate validity/expiry (no credential inputs).",
+      "description_markdown": "Production **defensive audit config** built on **`Rdp.Inspect`** (no authentication attempts, no credential inputs, `probe_ntlm_info: false`, `proxy_type: none`).\n\n- **Required Plugin:** `Rdp` (`Rdp.Inspect`)\n- **Required Wordlist Type:** `RdpHostPort` \u2014 format `HOST:PORT` (separator `:`, alias `IP,PORT`)\n- **Required Custom Statuses:** `NO_NLA` (`#EF4444`), `CERT_WARN` (`#F59E0B`)\n- **Checks:** Strict TLS 1.2+ X.509 validation, expiry/self-signed/hostname match, `< 30` days remaining warning, and NLA enforcement.\n- **Captures:** `rdpStatus`, `rdpCategory`, `rdpProtocol`, `rdpNlaSupported`, `rdpNlaRequired`, `rdpTlsVersion`, `rdpTlsCipher`, `rdpCertValid`, `rdpCertDaysLeft`, `rdpCertExpired`, `rdpCertSelfSigned`, `rdpCertHostMatch`, `rdpCertIssuer`, `rdpCertCN`\n\n### Status Classification\n- **SUCCESS** \u2014 Connected with NLA required and valid TLS 1.2+ certificate (\u2265 30 days left)\n- **NO_NLA** \u2014 Endpoint does not require Network Level Authentication\n- **CERT_WARN** \u2014 Certificate invalid, expired, self-signed, hostname-mismatched, or `< 30` days remaining\n- **RETRY** \u2014 `NETWORK_ERROR` or `TIMEOUT`\n- **FAIL** \u2014 Unable to establish RDP TLS handshake\n\n> Use only against RDP servers you own or have explicit permission to audit.",
       "category": "Network",
       "wordlist_types": [
-        "RdpHostUserPass"
+        "RdpHostPort"
       ],
       "required_plugins": [
         "Rdp"
       ],
       "required_wordlist_types": [
         {
-          "name": "RdpHostUserPass",
-          "regex": "^[^:\\s]+:[^:]+:.+$",
+          "name": "RdpHostPort",
+          "regex": "^[^:\\s]+:[0-9]{1,5}$",
           "verify": true,
           "separator": ":",
           "slices": [
             "HOST",
-            "USER",
-            "PASS"
+            "PORT"
           ],
           "slices_alias": [
             "IP",
-            "USERNAME",
-            "PASSWORD"
+            "PORT"
           ]
         }
       ],
       "required_custom_statuses": [
         {
-          "name": "RDP_LOCKED",
+          "name": "NO_NLA",
+          "color": "#EF4444"
+        },
+        {
+          "name": "CERT_WARN",
           "color": "#F59E0B"
         }
       ],
@@ -47,11 +49,11 @@
       "telegram_channel": "@BlackBullet2",
       "telegram_url": "https://t.me/BlackBullet2",
       "homepage_url": "https://github.com/imrroot/BlackBullet2-Hub",
-      "download_url": "https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP-Checker-Sample.opk",
-      "sha256": "c497a1cb3646bec7df4669c63436b69a3ef72584b7d3adcdd5c787c9c4e4de19",
-      "size_bytes": 2329,
+      "download_url": "https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP-TLS-NLA-Inspector.opk",
+      "sha256": "88e8b1c7437d265893cc2a17648ae9c356e526dd481b9c124abae7cdcfa7628f",
+      "size_bytes": 2635,
       "min_app_version": "2.0.7",
-      "updated_utc": "2026-12-25T10:58:06Z"
+      "updated_utc": "2026-12-25T11:35:40Z"
     }
   ]
 }

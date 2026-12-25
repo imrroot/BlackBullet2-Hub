@@ -90,11 +90,11 @@ All themes are WCAG-contrast-checked, validated against the **BlackBullet2** Vie
 
 ## Configs Catalog
 
-| Config | Version | Category | Wordlist Type | Required Plugin | Custom Status | Download | Size |
+| Config | Version | Category | Wordlist Type | Required Plugin | Custom Statuses | Download | Size |
 | :--- | :---: | :---: | :--- | :--- | :--- | :--- | ---: |
-| **RDP Checker (Sample)** | `1.0.0` | Network | `RdpHostUserPass` (`HOST:USER:PASS`) | `Rdp` | `RDP_LOCKED` (`#F59E0B`) | [RDP-Checker-Sample.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP-Checker-Sample.opk) | 2329 B |
+| **RDP TLS & NLA Inspector** | `1.0.0` | Network | `RdpHostPort` (`HOST:PORT`) | `Rdp` | `NO_NLA` (`#EF4444`), `CERT_WARN` (`#F59E0B`) | [RDP-TLS-NLA-Inspector.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP-TLS-NLA-Inspector.opk) | 2635 B |
 
-- **RDP Checker (Sample)** — Sample unlocked config demonstrating Hub's automatic dependency bundle (`Rdp` plugin) and additive `Environment.ini` merge (`RdpHostUserPass` wordlist type + `RDP_LOCKED` status). SHA-256 `c497a1cb3646bec7df4669c63436b69a3ef72584b7d3adcdd5c787c9c4e4de19`.
+- **RDP TLS & NLA Inspector (`1.0.0`)** — Defensive RDP TLS 1.2+, X.509 certificate, and NLA enforcement audit config built on `Rdp.Inspect` (no credential inputs, `probe_ntlm_info: false`). SHA-256 `88e8b1c7437d265893cc2a17648ae9c356e526dd481b9c124abae7cdcfa7628f`.
 
 ## External Tools
 
