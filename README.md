@@ -11,6 +11,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0ea5a4?style=for-the-badge)](https://github.com/imrroot/BlackBullet2-Hub/releases/tag/catalog)
 [![Submit](https://img.shields.io/badge/Submit%20Free-%40MrRooot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MrRooot)
+[![Configs](https://img.shields.io/badge/Configs-1-3b82f6?style=for-the-badge)](#configs-catalog)
 [![Plugins](https://img.shields.io/badge/Signed%20Plugins-1-22c55e?style=for-the-badge)](#plugins-catalog)
 [![Themes](https://img.shields.io/badge/Themes-6-8b5cf6?style=for-the-badge)](#themes-catalog)
 
@@ -87,9 +88,16 @@ All themes are WCAG-contrast-checked, validated against the **BlackBullet2** Vie
 
 ---
 
-## Configs & External Tools
+## Configs Catalog
 
-- **`configs/configs.json`** — Free community configs catalog (ready for submissions).
+| Config | Version | Category | Wordlist Type | Required Plugin | Custom Status | Download | Size |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- | ---: |
+| **RDP Checker (Sample)** | `1.0.0` | Network | `RdpHostUserPass` (`HOST:USER:PASS`) | `Rdp` | `RDP_LOCKED` (`#F59E0B`) | [RDP-Checker-Sample.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP-Checker-Sample.opk) | 2329 B |
+
+- **RDP Checker (Sample)** — Sample unlocked config demonstrating Hub's automatic dependency bundle (`Rdp` plugin) and additive `Environment.ini` merge (`RdpHostUserPass` wordlist type + `RDP_LOCKED` status). SHA-256 `c497a1cb3646bec7df4669c63436b69a3ef72584b7d3adcdd5c787c9c4e4de19`.
+
+## External Tools
+
 - **`tools/tools.json`** — Standalone companion tools catalog (SHA-256 verified, extracted to `UserData/Tools`).
 
 ---
