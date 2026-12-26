@@ -12,7 +12,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0ea5a4?style=for-the-badge)](https://github.com/imrroot/BlackBullet2-Hub/releases/tag/catalog)
 [![Submit](https://img.shields.io/badge/Submit%20Free-%40MrRooot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MrRooot)
 [![Configs](https://img.shields.io/badge/Configs-1-3b82f6?style=for-the-badge)](#configs-catalog)
-[![Plugins](https://img.shields.io/badge/Signed%20Plugins-1-22c55e?style=for-the-badge)](#plugins-catalog)
+[![Plugins](https://img.shields.io/badge/Signed%20Plugins-2-22c55e?style=for-the-badge)](#plugins-catalog)
 [![Themes](https://img.shields.io/badge/Themes-6-8b5cf6?style=for-the-badge)](#themes-catalog)
 
 [![Channel](https://img.shields.io/badge/Telegram%20Channel-t.me%2FBlackBullet2-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/BlackBullet2)
@@ -65,11 +65,13 @@
 
 ## Plugins Catalog
 
-| Plugin | Version | Category | Exported Blocks | Package Download | Size |
-| :--- | :---: | :---: | :--- | :--- | ---: |
-| **Rdp** | `1.0.0` | Network | `Rdp.Connect`, `Rdp.Inspect` | [Rdp-1.0.0-win64.zip](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/Rdp-1.0.0-win64.zip) | 3.01 MB |
+| Plugin | Version | Category | Author / Channel | Exported Blocks | Package Download | Size |
+| :--- | :---: | :---: | :--- | :--- | :--- | ---: |
+| **Rdp** | `1.0.0` | Network | Main Developer MrRoot | `Rdp.Connect`, `Rdp.Inspect` | [Rdp-1.0.0-win64.zip](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/Rdp-1.0.0-win64.zip) | 3.01 MB |
+| **SliderCaptcha** | `1.1.0` | Captcha | `@Real_zezomod` · [@ArabConfigs](https://t.me/ArabConfigs) | `SliderCaptcha.Solve`, `SliderCaptcha.SolveAndTrack`, `SliderCaptcha.MakeTrack` | [SliderCaptcha-1.1.0-win64.zip](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/SliderCaptcha-1.1.0-win64.zip) | 918.5 KB |
 
 - **Rdp (`1.0.0`)** — Signed native C++ ABI v1 RDP connector & inspector with CredSSP/NLA v2–v6, NTLMv2 (MIC + channel binding), detailed `NTSTATUS`/`ERRINFO_*` classification, custom X.509 cert pinning/verification, and HTTP/SOCKS proxy support. Self-contained Windows x64 archive (SHA-256 `987dd1dda5509efcf8a64a76d7ee9232dfb04e7f50e1148bc9c3d9ddc51a1f0e`).
+- **SliderCaptcha (`1.1.0`)** — Signed native C++ ABI v2 slider captcha solver & drag-track generator by `@Real_zezomod` ([`@ArabConfigs`](https://t.me/ArabConfigs)), signed by Main Developer MrRoot for concurrent Multi-Run execution (SHA-256 `610eb6c78ccb7072737fe6a676584b029b8cae37096b1112c12b51859ec5e7e9`). <img src="assets/slidercaptcha-real-zezomod.jpg" width="24" height="24" alt="SliderCaptcha / @Real_zezomod" />
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "imrroot/BlackBullet2-Hub",
-  "updated_utc": "2026-12-25T07:27:33Z",
+  "updated_utc": "2026-12-26T16:34:22Z",
   "channels": [
     {
       "id": "general-plugins",
@@ -29,6 +29,31 @@
       "blocks": [
         "Rdp.Connect",
         "Rdp.Inspect"
+      ]
+    },
+    {
+      "id": "SliderCaptcha",
+      "name": "SliderCaptcha",
+      "version": "1.1.0",
+      "author": "@Real_zezomod",
+      "signer": "Main Developer MrRoot",
+      "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/slidercaptcha-real-zezomod.jpg",
+      "summary": "Fast native C++ ABI v2 slider captcha solver & human-like track generator optimized for concurrent Multi-Run jobs.",
+      "description_markdown": "Signed native C++ ABI v2 **SliderCaptcha** plugin packaged for Windows x64 Multi-Run jobs.\n\n- **Author:** `@Real_zezomod` ([`@ArabConfigs`](https://t.me/ArabConfigs))\n- **Signed By:** Main Developer MrRoot (`mrroot-main-1`)\n- **Blocks:** `SliderCaptcha.Solve`, `SliderCaptcha.SolveAndTrack`, `SliderCaptcha.MakeTrack`\n- **Runtime Capabilities:** Thread-safe execution (`CAP_THREAD_SAFE`) and zero-overhead variable skipping (`CAP_SKIP_VARIABLES`).\n- **Self-contained:** Bundles required MinGW runtime DLLs cleanly beside `plugin.dll` and `plugin.sig`.",
+      "category": "Captcha",
+      "channel": "general-plugins",
+      "download_url": "https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/SliderCaptcha-1.1.0-win64.zip",
+      "sha256": "610eb6c78ccb7072737fe6a676584b029b8cae37096b1112c12b51859ec5e7e9",
+      "size_bytes": 940591,
+      "min_app_version": "2.0.7",
+      "updated_utc": "2026-12-26T16:34:22Z",
+      "homepage_url": "https://github.com/imrroot/BlackBullet2-Hub",
+      "telegram_channel": "@ArabConfigs",
+      "telegram_url": "https://t.me/ArabConfigs",
+      "blocks": [
+        "SliderCaptcha.Solve",
+        "SliderCaptcha.SolveAndTrack",
+        "SliderCaptcha.MakeTrack"
       ]
     }
   ]
