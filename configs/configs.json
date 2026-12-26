@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "imrroot/BlackBullet2-Hub",
-  "updated_utc": "2026-12-26T17:55:00Z",
+  "updated_utc": "2026-12-26T18:38:00Z",
   "configs": [
     {
       "id": "RDP",
@@ -78,6 +78,28 @@
       "size_bytes": 20297,
       "min_app_version": "2.0.7",
       "updated_utc": "2026-12-26T17:53:58Z"
+    },
+    {
+      "id": "REDDIT-FULL-CAP-BY-RO_OT911.locked",
+      "name": "REDDIT FULL CAP",
+      "version": "1.0.0",
+      "author": "@RO_OT911",
+      "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/ro-ot911-bytebreach.jpg",
+      "summary": "Author-locked Reddit Full Cap config by @RO_OT911 (@olllllllllollllllllllllol). Runs in Multi-Run Jobs only.",
+      "description_markdown": "**REDDIT FULL CAP** author-locked config by `@RO_OT911` ([`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)).\n\n- **Required Plugins:** None\n- **Execution Mode:** Author-locked config \u2014 runs in **Multi-Run Jobs** only and blocks opening, editing, or re-authoring.",
+      "category": "General",
+      "wordlist_types": [],
+      "required_plugins": [],
+      "locked": true,
+      "access_tier": "free",
+      "telegram_channel": "@olllllllllollllllllllllol",
+      "telegram_url": "https://t.me/olllllllllollllllllllllol",
+      "homepage_url": "https://github.com/imrroot/BlackBullet2-Hub",
+      "download_url": "https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/REDDIT-FULL-CAP-BY-RO_OT911.locked.opk",
+      "sha256": "74d9842c44418a9ec4522ceb17b983ca6c914c82c47acf1475de92d4b88c273d",
+      "size_bytes": 205932,
+      "min_app_version": "2.0.7",
+      "updated_utc": "2026-12-26T18:37:48Z"
     }
   ]
 }
