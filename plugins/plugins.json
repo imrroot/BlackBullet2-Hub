@@ -15,6 +15,7 @@
       "version": "1.0.0",
       "author": "Main Developer MrRoot",
       "signer": "Main Developer MrRoot",
+      "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/mrroot-logo.jpg",
       "summary": "Fast Multi-Run RDP connector & inspector with CredSSP/NLA v2-v6, NTSTATUS/ERRINFO error classification, X.509 cert verification/pinning, and HTTP/SOCKS proxy support.",
       "description_markdown": "Native C++ ABI v1 **RDP** plugin optimized for high-concurrency Multi-Run jobs.\n\n- **Blocks:** `Rdp.Connect`, `Rdp.Inspect`\n- **Auth & Protocols:** X.224 (`PROTOCOL_HYBRID_EX`, `PROTOCOL_HYBRID`, `PROTOCOL_SSL`, `PROTOCOL_RDP`), CredSSP v2-v6, NTLMv2 (with MIC & RFC 5929 channel binding), Early User Authorization, and optional MCS/Demand Active session check (`verify_session`).\n- **Detailed Error Detection:** Classifies `NTSTATUS` (`BAD_PASSWORD`, `USER_NOT_FOUND`, `LOGON_FAILURE`, `ACCOUNT_LOCKED`, `ACCOUNT_DISABLED`, `PASSWORD_EXPIRED`, `PASSWORD_MUST_CHANGE`, `ACCOUNT_EXPIRED`, `ACCOUNT_RESTRICTION`, `LOGON_HOURS`, `INVALID_WORKSTATION`, `RDP_NOT_ALLOWED`, `ACCESS_DENIED`, `NO_LOGON_SERVERS`, `DOMAIN_NOT_FOUND`, `SMARTCARD_REQUIRED`, `NOT_SUPPORTED`), `RDP_NEG_FAILURE`, `ERRINFO_*`, licensing errors, TLS alerts, timeouts, DNS, and proxy failures.\n- **Certificate Handling:** `accept_all`, `verify_strict`, `verify_ca_only`, `verify_pin`, and `verify_pin_or_system` with custom CA bundle (inline PEM or file path), leaf SHA-256 / SPKI pinning, SNI override, expiry/hostname checks, and opt-in `CERT_PEM`.\n- **Proxies:** `http` (CONNECT), `socks4`, `socks4a`, `socks5`, and `auto`.\n- **Self-contained:** Statically links OpenSSL 3.6.5 (no extra OpenSSL DLLs required) and supports concurrent multi-bot execution.",
       "category": "Network",
@@ -25,6 +26,7 @@
       "min_app_version": "2.0.7",
       "updated_utc": "2026-12-25T07:27:33Z",
       "homepage_url": "https://github.com/imrroot/BlackBullet2-Hub",
+      "telegram_channel": "@BlackBullet2",
       "telegram_url": "https://t.me/BlackBullet2",
       "blocks": [
         "Rdp.Connect",
