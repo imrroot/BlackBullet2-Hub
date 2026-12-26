@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "imrroot/BlackBullet2-Hub",
-  "updated_utc": "2026-12-26T17:49:22Z",
+  "updated_utc": "2026-12-26T17:55:00Z",
   "configs": [
     {
       "id": "RDP",
@@ -52,6 +52,32 @@
       "size_bytes": 52254,
       "min_app_version": "2.0.7",
       "updated_utc": "2026-12-26T17:49:22Z"
+    },
+    {
+      "id": "TPPLAY",
+      "name": "TPPLAY",
+      "version": "1.0.0",
+      "author": "@Real_zezomod",
+      "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/slidercaptcha-real-zezomod.jpg",
+      "summary": "TPPLAY account & wallet check config using Credentials wordlists and the signed SliderCaptcha plugin.",
+      "description_markdown": "**TPPLAY** (`TPPLAY - Update(MrRoot)`) config by `@Real_zezomod` ([`@ArabConfigs`](https://t.me/ArabConfigs)).\n\n- **Required Plugin:** `SliderCaptcha` (`SliderCaptcha.SolveAndTrack`)\n- **Wordlist Type:** `Credentials` (`USERNAME:PASSWORD` / `USER:PASS`)\n- **Captures:** `balance`, `totalWithdraw`, `totalRecharge`, `Config_By`\n- **Runtime Notes:** Uses built-in NodeJS script signing (`INTERPRETER:NodeJS`), `SliderCaptcha.SolveAndTrack`, and HTTP checks.",
+      "category": "General",
+      "wordlist_types": [
+        "Credentials"
+      ],
+      "required_plugins": [
+        "SliderCaptcha"
+      ],
+      "locked": false,
+      "access_tier": "free",
+      "telegram_channel": "@ArabConfigs",
+      "telegram_url": "https://t.me/ArabConfigs",
+      "homepage_url": "https://github.com/imrroot/BlackBullet2-Hub",
+      "download_url": "https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/TPPLAY.opk",
+      "sha256": "2605667aa162ccfe787cafe3ab34adf421937b2a5ec5eeff937f618d0736b199",
+      "size_bytes": 20297,
+      "min_app_version": "2.0.7",
+      "updated_utc": "2026-12-26T17:53:58Z"
     }
   ]
 }

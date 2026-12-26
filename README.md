@@ -11,7 +11,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0ea5a4?style=for-the-badge)](https://github.com/imrroot/BlackBullet2-Hub/releases/tag/catalog)
 [![Submit](https://img.shields.io/badge/Submit%20Free-%40MrRooot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MrRooot)
-[![Configs](https://img.shields.io/badge/Configs-1-3b82f6?style=for-the-badge)](#configs-catalog)
+[![Configs](https://img.shields.io/badge/Configs-2-3b82f6?style=for-the-badge)](#configs-catalog)
 [![Plugins](https://img.shields.io/badge/Signed%20Plugins-2-22c55e?style=for-the-badge)](#plugins-catalog)
 [![Themes](https://img.shields.io/badge/Themes-6-8b5cf6?style=for-the-badge)](#themes-catalog)
 
@@ -92,11 +92,13 @@ All themes are WCAG-contrast-checked, validated against the **BlackBullet2** Vie
 
 ## Configs Catalog
 
-| Config | Version | Category | Wordlist Type | Required Plugin | Custom Statuses | Download | Size |
-| :--- | :---: | :---: | :--- | :--- | :--- | :--- | ---: |
-| **RDP** | `1.0.0` | Network | `RdpHostUserPass` (`HOST:USER:PASS`) | `Rdp` | `RDP_LOCKED` (`#F59E0B`) | [RDP.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP.opk) | 51.0 KB |
+| Config | Version | Category | Author / Channel | Wordlist Type | Required Plugin | Custom Statuses | Download | Size |
+| :--- | :---: | :---: | :--- | :--- | :--- | :--- | :--- | ---: |
+| **RDP** | `1.0.0` | Network | Main Developer MrRoot · [@BlackBullet2](https://t.me/BlackBullet2) | `RdpHostUserPass` (`HOST:USER:PASS`) | `Rdp` | `RDP_LOCKED` (`#F59E0B`) | [RDP.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP.opk) | 51.0 KB |
+| **TPPLAY** | `1.0.0` | General | `@Real_zezomod` · [@ArabConfigs](https://t.me/ArabConfigs) | `Credentials` | `SliderCaptcha` | `—` | [TPPLAY.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/TPPLAY.opk) | 19.8 KB |
 
 - **RDP (`1.0.0`)** — Official RDP check config built on `Rdp.Connect` requiring the `Rdp` plugin, `RdpHostUserPass` wordlist type (`HOST:USER:PASS`, separator `:`, aliases `IP,USERNAME,PASSWORD`), and `RDP_LOCKED` custom status. SHA-256 `48f53ed6cca3543aa3721879b1fe3d01b2b5972d0cde147259128b3237b1b741`.
+- **TPPLAY (`1.0.0`)** — Config by `@Real_zezomod` ([`@ArabConfigs`](https://t.me/ArabConfigs)) using `Credentials` wordlists and requiring the signed `SliderCaptcha` plugin. SHA-256 `2605667aa162ccfe787cafe3ab34adf421937b2a5ec5eeff937f618d0736b199`. <img src="assets/slidercaptcha-real-zezomod.jpg" width="24" height="24" alt="TPPLAY / @Real_zezomod" />
 
 ## External Tools
 
