@@ -94,9 +94,9 @@ All themes are WCAG-contrast-checked, validated against the **BlackBullet2** Vie
 
 | Config | Version | Category | Wordlist Type | Required Plugin | Custom Statuses | Download | Size |
 | :--- | :---: | :---: | :--- | :--- | :--- | :--- | ---: |
-| **RDP TLS & NLA Inspector** | `1.0.0` | Network | `RdpHostPort` (`HOST:PORT`) | `Rdp` | `NO_NLA` (`#EF4444`), `CERT_WARN` (`#F59E0B`) | [RDP-TLS-NLA-Inspector.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP-TLS-NLA-Inspector.opk) | 2635 B |
+| **RDP** | `1.0.0` | Network | `RdpHostUserPass` (`HOST:USER:PASS`) | `Rdp` | `RDP_LOCKED` (`#F59E0B`) | [RDP.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/RDP.opk) | 51.0 KB |
 
-- **RDP TLS & NLA Inspector (`1.0.0`)** — Defensive RDP TLS 1.2+, X.509 certificate, and NLA enforcement audit config built on `Rdp.Inspect` (no credential inputs, `probe_ntlm_info: false`). SHA-256 `88e8b1c7437d265893cc2a17648ae9c356e526dd481b9c124abae7cdcfa7628f`.
+- **RDP (`1.0.0`)** — Official RDP check config built on `Rdp.Connect` requiring the `Rdp` plugin, `RdpHostUserPass` wordlist type (`HOST:USER:PASS`, separator `:`, aliases `IP,USERNAME,PASSWORD`), and `RDP_LOCKED` custom status. SHA-256 `48f53ed6cca3543aa3721879b1fe3d01b2b5972d0cde147259128b3237b1b741`.
 
 ## External Tools
 
