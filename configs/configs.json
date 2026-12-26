@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "imrroot/BlackBullet2-Hub",
-  "updated_utc": "2026-12-26T18:38:00Z",
+  "updated_utc": "2026-12-26T19:13:00Z",
   "configs": [
     {
       "id": "RDP",
@@ -100,6 +100,28 @@
       "size_bytes": 205932,
       "min_app_version": "2.0.7",
       "updated_utc": "2026-12-26T18:37:48Z"
+    },
+    {
+      "id": "MEETIC.FR-BY-RO_OT911.locked",
+      "name": "MEETIC.FR",
+      "version": "1.0.0",
+      "author": "@RO_OT911",
+      "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/ro-ot911-bytebreach.jpg",
+      "summary": "Author-locked Meetic.fr config by @RO_OT911 (@olllllllllollllllllllllol). Runs in Multi-Run Jobs only.",
+      "description_markdown": "**MEETIC.FR** author-locked config by `@RO_OT911` ([`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)).\n\n- **Required Plugins:** None\n- **Execution Mode:** Author-locked config \u2014 runs in **Multi-Run Jobs** only and blocks opening, editing, or re-authoring.",
+      "category": "General",
+      "wordlist_types": [],
+      "required_plugins": [],
+      "locked": true,
+      "access_tier": "free",
+      "telegram_channel": "@olllllllllollllllllllllol",
+      "telegram_url": "https://t.me/olllllllllollllllllllllol",
+      "homepage_url": "https://github.com/imrroot/BlackBullet2-Hub",
+      "download_url": "https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/MEETIC.FR-BY-RO_OT911.locked.opk",
+      "sha256": "972090b3b08cd1cd35f10c7953ee1da0d3bb0150af2606ed61d7f539345c623b",
+      "size_bytes": 38565,
+      "min_app_version": "2.0.7",
+      "updated_utc": "2026-12-26T19:02:17Z"
     }
   ]
 }
