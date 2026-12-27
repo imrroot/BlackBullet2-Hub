@@ -11,7 +11,7 @@
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0ea5a4?style=for-the-badge)](https://github.com/imrroot/BlackBullet2-Hub/releases/tag/catalog)
 [![Submit](https://img.shields.io/badge/Submit%20Free-%40MrRooot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/MrRooot)
-[![Configs](https://img.shields.io/badge/Configs-4-3b82f6?style=for-the-badge)](#configs-catalog)
+[![Configs](https://img.shields.io/badge/Configs-5-3b82f6?style=for-the-badge)](#configs-catalog)
 [![Plugins](https://img.shields.io/badge/Signed%20Plugins-2-22c55e?style=for-the-badge)](#plugins-catalog)
 [![Themes](https://img.shields.io/badge/Themes-6-8b5cf6?style=for-the-badge)](#themes-catalog)
 
@@ -98,11 +98,13 @@ All themes are WCAG-contrast-checked, validated against the **BlackBullet2** Vie
 | **TPPLAY** | `1.0.0` | General | `@Real_zezomod` · [@ArabConfigs](https://t.me/ArabConfigs) | `Credentials` | `SliderCaptcha` | `—` | [TPPLAY.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/TPPLAY.opk) | 19.8 KB |
 | **REDDIT FULL CAP** | `1.0.0` | General (Locked) | `@RO_OT911` · [@olllllllllollllllllllllol](https://t.me/olllllllllollllllllllllol) | `—` | `—` | `—` | [REDDIT-FULL-CAP-BY-RO_OT911.locked.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/REDDIT-FULL-CAP-BY-RO_OT911.locked.opk) | 201.1 KB |
 | **MEETIC.FR** | `1.0.0` | General (Locked) | `@RO_OT911` · [@olllllllllollllllllllllol](https://t.me/olllllllllollllllllllllol) | `—` | `—` | `—` | [MEETIC.FR-BY-RO_OT911.locked.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/MEETIC.FR-BY-RO_OT911.locked.opk) | 37.7 KB |
+| **Disonsdemain.fr** | `1.0.0` | General (Locked) | `@RO_OT911` · [@olllllllllollllllllllllol](https://t.me/olllllllllollllllllllllol) | `—` | `—` | `—` | [Disonsdemain.fr-BY-RO_OT911.locked.opk](https://github.com/imrroot/BlackBullet2-Hub/releases/download/catalog/Disonsdemain.fr-BY-RO_OT911.locked.opk) | 37.5 KB |
 
 - **RDP (`1.0.0`)** — Official RDP check config built on `Rdp.Connect` requiring the `Rdp` plugin, `RdpHostUserPass` wordlist type (`HOST:USER:PASS`, separator `:`, aliases `IP,USERNAME,PASSWORD`), and `RDP_LOCKED` custom status. SHA-256 `48f53ed6cca3543aa3721879b1fe3d01b2b5972d0cde147259128b3237b1b741`.
 - **TPPLAY (`1.0.0`)** — Config by `@Real_zezomod` ([`@ArabConfigs`](https://t.me/ArabConfigs)) using `Credentials` wordlists and requiring the signed `SliderCaptcha` plugin. SHA-256 `2605667aa162ccfe787cafe3ab34adf421937b2a5ec5eeff937f618d0736b199`. <img src="assets/slidercaptcha-real-zezomod.jpg" width="24" height="24" alt="TPPLAY / @Real_zezomod" />
 - **REDDIT FULL CAP (`1.0.0`)** — Author-locked config by `@RO_OT911` ([`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)) that runs in Multi-Run Jobs only. SHA-256 `74d9842c44418a9ec4522ceb17b983ca6c914c82c47acf1475de92d4b88c273d`. <img src="assets/ro-ot911-bytebreach.jpg" width="24" height="24" alt="REDDIT FULL CAP / @RO_OT911" />
 - **MEETIC.FR (`1.0.0`)** — Author-locked config by `@RO_OT911` ([`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)) that runs in Multi-Run Jobs only. SHA-256 `972090b3b08cd1cd35f10c7953ee1da0d3bb0150af2606ed61d7f539345c623b`. <img src="assets/ro-ot911-bytebreach.jpg" width="24" height="24" alt="MEETIC.FR / @RO_OT911" />
+- **Disonsdemain.fr (`1.0.0`)** — Author-locked config by `@RO_OT911` ([`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)) that runs in Multi-Run Jobs only (`Plan`, `maxDeviceCount`, `Expiry`, `DaysLeft`, `autoRenew`). SHA-256 `6a1b8d1dbc23f8f10c80ec9f3325768841421cf0e2be0536153e15ee86f7a02e`. <img src="assets/ro-ot911-bytebreach.jpg" width="24" height="24" alt="Disonsdemain.fr / @RO_OT911" />
 
 ## External Tools
 
