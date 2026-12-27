@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "imrroot/BlackBullet2-Hub",
-  "updated_utc": "2026-12-27T11:32:00Z",
+  "updated_utc": "2026-12-27T11:36:00Z",
   "configs": [
     {
       "id": "RDP",
@@ -60,10 +60,14 @@
       "version": "1.0.0",
       "author": "@RO_OT911",
       "author_logo_url": "https://raw.githubusercontent.com/imrroot/BlackBullet2-Hub/main/assets/ro-ot911-bytebreach.jpg",
-      "summary": "Author-locked Reddit Full Cap config by @RO_OT911 (@olllllllllollllllllllllol). Runs in Multi-Run Jobs only.",
-      "description_markdown": "**REDDIT FULL CAP** author-locked config listed on **BlackBullet2 Hub**.\n\n- **Author:** `@RO_OT911`\n- **Channel:** [`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)\n- **Category:** `General` \u00b7 **Package:** `REDDIT-FULL-CAP-BY-RO_OT911.locked.opk` (`201.1 KB`, `v1.0.0`)\n- **Required Plugins:** None\n- **Execution Mode:** Author-locked config \u2014 runs in **Multi-Run Jobs** only and blocks opening, editing, or re-authoring.\n\n> **Hub Info:** Verified via HTTPS & SHA-256 checksum on `imrroot/BlackBullet2-Hub`. After installing, refresh **Configs** inside BlackBullet2 and launch via **Multi-Run Jobs**.",
+      "summary": "Author-locked Reddit Full Cap config (account, join date, karma, gold & suspended status) by @RO_OT911 (@olllllllllollllllllllllol).",
+      "capture_example": "xxxxx:xxxxx | USER = example_user | JOINED = 2021-05-14 | POST_KARMA = 1240 | COMMENT_KARMA = 8520 | GOLD_EARNED = 200 | is_gold = NO❌ | is_suspended = NO❌ | CONFIG_BY = @RO_OT911",
+      "description_markdown": "**REDDIT FULL CAP** author-locked config listed on **BlackBullet2 Hub**.\n\n- **Author:** `@RO_OT911`\n- **Channel:** [`@olllllllllollllllllllllol`](https://t.me/olllllllllollllllllllllol)\n- **Category:** `General` \u00b7 **Package:** `REDDIT-FULL-CAP-BY-RO_OT911.locked.opk` (`201.1 KB`, `v1.0.0`)\n- **Wordlist:** `Credentials` / `Default` (`USER:PASS`)\n- **Proxies:** `HTTP`, `HTTPS`, `SOCKS4`, `SOCKS4A`, `SOCKS5` (Suggested Bots: `30`)\n- **Required Plugins:** None\n- **Execution Mode:** Author-locked config \u2014 runs in **Multi-Run Jobs** only and blocks opening, editing, or re-authoring.\n- **Statuses:** `SUCCESS`, `CUSTOM` (suspended account), `RETRY`, `FAIL`\n- **Captures:** `USER`, `JOINED` (`yyyy-MM-dd`), `POST_KARMA`, `COMMENT_KARMA`, `GOLD_EARNED`, `is_gold`, `is_suspended`, `CONFIG_BY`\n\n### Capture Example\n```text\nxxxxx:xxxxx | USER = example_user | JOINED = 2021-05-14 | POST_KARMA = 1240 | COMMENT_KARMA = 8520 | GOLD_EARNED = 200 | is_gold = NO❌ | is_suspended = NO❌ | CONFIG_BY = @RO_OT911\n```\n\n> **Hub Info:** Verified via HTTPS & SHA-256 checksum on `imrroot/BlackBullet2-Hub`. Update to **BlackBullet2 Hub v2.0.9+** for inline capture previews directly on catalog cards.",
       "category": "General",
-      "wordlist_types": [],
+      "wordlist_types": [
+        "Credentials",
+        "Default"
+      ],
       "required_plugins": [],
       "locked": true,
       "access_tier": "free",
